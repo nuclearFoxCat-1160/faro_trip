@@ -543,6 +543,109 @@ main {
   border-radius: 8px;
 }
 
+/* Weather forecast */
+.forecast {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.forecast__day {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+}
+
+.forecast__day p {
+  margin: 0;
+}
+
+.forecast__date {
+  font-weight: 700;
+  color: var(--sea);
+}
+
+.forecast__place {
+  font-size: .9rem;
+  color: var(--muted);
+}
+
+.forecast__sky span {
+  color: var(--cliff);
+}
+
+.forecast__temp {
+  font-variant-numeric: tabular-nums;
+}
+
+.forecast__temp strong {
+  font-size: 1.6rem;
+  line-height: 1.2;
+}
+
+.forecast__temp span {
+  color: var(--muted);
+}
+
+.forecast__note {
+  font-size: .92rem;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  margin-top: 4px !important;
+}
+
+/* Packing checklist */
+.packing {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.packing__group {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+}
+
+.packing__group h3 {
+  font-size: 1.1rem;
+  color: var(--sea);
+  margin-bottom: 8px;
+}
+
+.packing__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.packing__list label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.packing__list input {
+  width: 20px;
+  height: 20px;
+  margin: 4px 0 0;
+  flex: none;
+  accent-color: var(--sea);
+}
+
+.packing__list label:has(input:checked) {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
 /* Tips */
 .tips {
   display: grid;
@@ -582,6 +685,10 @@ main {
 
 /* Responsive */
 @media (max-width: 760px) {
+  .forecast {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .overview a {
     grid-template-columns: 1fr;
   }
@@ -609,7 +716,8 @@ main {
   }
 
   .flights,
-  .tips {
+  .tips,
+  .packing {
     grid-template-columns: 1fr;
   }
 

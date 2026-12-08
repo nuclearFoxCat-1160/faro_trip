@@ -89,3 +89,15 @@ document.querySelectorAll('.flip').forEach((flip) => {
   corner.addEventListener('click', () => turn(true));
   back.addEventListener('click', () => turn(false));
 });
+
+// Packing checklist, remembered on this device only.
+const PACKING = 'algarve-packing';
+let packed = {};
+try { packed = JSON.parse(localStorage.getItem(PACKING)) || {}; } catch {}
+document.querySelectorAll('.packing input[data-key]').forEach((box) => {
+  box.checked = !!packed[box.dataset.key];
+  box.addEventListener('change', () => {
+    packed[box.dataset.key] = box.checked;
+    try { localStorage.setItem(PACKING, JSON.stringify(packed)); } catch {}
+  });
+});

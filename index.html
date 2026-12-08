@@ -35,6 +35,8 @@
     <a href="#day3">第三日</a>
     <a href="#day4">第四日</a>
     <a href="#hotels">酒店</a>
+    <a href="#weather">天氣</a>
+    <a href="#packing">執行李</a>
     <a href="#tips" hidden>貼士</a>
   </nav>
 
@@ -319,6 +321,90 @@
           </div>
         </div>
       </article>
+    </section>
+
+    <section id="weather" class="section">
+      <h2>天氣預報</h2>
+      <p class="lead">四日都係晴天、微風，基本上唔會落雨（0–1%）。日間最高 16–17°C，但早晚好凍，拉各斯清晨可以低至 4–5°C。約 17:15 日落，之後氣溫好快跌到 10°C 左右。</p>
+      <div class="forecast">
+        <article class="forecast__day">
+          <p class="forecast__date">12月11日（五）</p>
+          <p class="forecast__place">法魯 → 拉各斯</p>
+          <p class="forecast__sky"><span aria-hidden="true">☀</span> 晴，微風</p>
+          <p class="forecast__temp"><strong>17°</strong> <span>/ 4°</span></p>
+          <p class="forecast__note">中午到埗約 15°C。17:18 日落後去憐憫角會凍，帶外套。</p>
+        </article>
+        <article class="forecast__day">
+          <p class="forecast__date">12月12日（六）</p>
+          <p class="forecast__place">拉各斯</p>
+          <p class="forecast__sky"><span aria-hidden="true">☀</span> 晴，微風</p>
+          <p class="forecast__temp"><strong>17°</strong> <span>/ 5°</span></p>
+          <p class="forecast__note">坐船 11:00–13:30 約 14–17°C，風細，好適合出海。</p>
+        </article>
+        <article class="forecast__day">
+          <p class="forecast__date">12月13日（日）</p>
+          <p class="forecast__place">拉各斯 → 法魯</p>
+          <p class="forecast__sky"><span aria-hidden="true">☀</span> 晴，微風</p>
+          <p class="forecast__temp"><strong>17°</strong> <span>/ 7–9°</span></p>
+          <p class="forecast__note">下晝坐巴士，晚上法魯約 11–13°C。</p>
+        </article>
+        <article class="forecast__day">
+          <p class="forecast__date">12月14日（一）</p>
+          <p class="forecast__place">法魯</p>
+          <p class="forecast__sky"><span aria-hidden="true">☀</span> 晴，微風</p>
+          <p class="forecast__temp"><strong>17°</strong> <span>/ 9°</span></p>
+          <p class="forecast__note">早上行街 10:00–12:00 約 14–15°C。</p>
+        </article>
+      </div>
+      <p class="note">紫外線中等：冬天太陽都猛，尤其喺海上，記得戴太陽眼鏡同搽防曬。資料來自 BBC 天氣（Met Office），12月8日更新；出發前一日再睇一次。</p>
+    </section>
+
+    <section id="packing" class="section">
+      <h2>執行李清單</h2>
+      <div class="packing">
+        <div class="packing__group">
+          <h3>證件同訂單</h3>
+          <ul class="packing__list">
+            <li><label><input type="checkbox" data-key="passport"> 護照</label></li>
+            <li><label><input type="checkbox" data-key="boarding"> 登機證（FR4147 去程、FR4148 回程）</label></li>
+            <li><label><input type="checkbox" data-key="bookings"> 兩間酒店、船團、Flixbus 嘅確認（手機存定截圖，唔使上網都睇到）</label></li>
+            <li><label><input type="checkbox" data-key="insurance"> 旅遊保險、GHIC/EHIC 卡</label></li>
+            <li><label><input type="checkbox" data-key="cash"> 少少歐元現金，另加可以喺外國用嘅信用卡</label></li>
+            <li><label><input type="checkbox" data-key="apps"> 手機裝好 Bolt 同 GetYourGuide App</label></li>
+          </ul>
+        </div>
+        <div class="packing__group">
+          <h3>衫褲</h3>
+          <ul class="packing__list">
+            <li><label><input type="checkbox" data-key="tshirts"> 長袖 T 恤，日間著</label></li>
+            <li><label><input type="checkbox" data-key="warm"> 保暖外套或者毛衣，早晚用，最低得 4–5°C</label></li>
+            <li><label><input type="checkbox" data-key="windproof"> 防風外套，坐船同去海崖用</label></li>
+            <li><label><input type="checkbox" data-key="hat"> 帽或者頸巾，坐船時海風大</label></li>
+            <li><label><input type="checkbox" data-key="shoes"> 好行、防滑嘅鞋，舊城同海崖小徑係石仔路</label></li>
+            <li><label><input type="checkbox" data-key="basics"> 睡衣、內衣褲、襪（四日份）</label></li>
+          </ul>
+        </div>
+        <div class="packing__group">
+          <h3>日用品</h3>
+          <ul class="packing__list">
+            <li><label><input type="checkbox" data-key="sun"> 太陽眼鏡、防曬</label></li>
+            <li><label><input type="checkbox" data-key="seasick"> 暈浪丸，坐船前食</label></li>
+            <li><label><input type="checkbox" data-key="meds"> 平時食開嘅藥</label></li>
+            <li><label><input type="checkbox" data-key="charger"> 手機充電器、尿袋</label></li>
+            <li><label><input type="checkbox" data-key="adapter"> 歐洲插頭轉換器（兩腳圓插）</label></li>
+            <li><label><input type="checkbox" data-key="daybag"> 細背囊，日間行街、坐船用</label></li>
+          </ul>
+        </div>
+        <div class="packing__group">
+          <h3>行李規定（Ryanair）</h3>
+          <ul class="packing__list">
+            <li><label><input type="checkbox" data-key="checked"> 一件 20kg 寄艙行李；每人一件細手提，要放得入前面座位底</label></li>
+            <li><label><input type="checkbox" data-key="liquids"> 手提行李入面嘅液體每支唔可以多過 100ml，大支嘅放寄艙</label></li>
+            <li><label><input type="checkbox" data-key="souvenirs"> 留位買手信：橄欖油、蜂蜜、罐頭魚返程都要放寄艙行李</label></li>
+          </ul>
+        </div>
+      </div>
+      <p class="note">剔咗嘅項目只會儲存喺呢部手機或電腦。</p>
     </section>
 
     <section id="tips" class="section" hidden>
